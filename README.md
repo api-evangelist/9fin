@@ -86,8 +86,8 @@ Model Context Protocol servers that expose the API to agents.
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [9Fin Domain Security](https://apis.io/security/9fin/9fin-domain-security/)
-- [9Fin Trust Center](https://apis.io/security/9fin/9fin-trust-center/)
+- [9FIN Domain Security](https://apis.io/security/9fin/9fin-domain-security/)
+- [9FIN Trust Center](https://apis.io/security/9fin/9fin-trust-center/)
 
 ## Where to find this API
 
@@ -105,18 +105,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 22.3** — emerging · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 24.1** — emerging · rubric 0.28.1 · scored 2026-11-21
 
 | Facet | Score |
 |---|---|
 | Discoverability | 58.3 |
 | Contract quality | 0.0 |
 | Contract governance | 18.2 |
-| Operational transparency | 28.9 |
+| Operational transparency | 28.6 |
 | Developer ergonomics | 2.4 |
-| Access clarity | 50.0 |
+| Access clarity | 55.3 |
 
-**Agent readiness 12.2** — agent-aware
+**Agent readiness 12.0** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -141,8 +141,12 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
 
-**Regulatory alignment 20.7** — Securities & Market Data
+**Regulatory alignment 25.9** — Securities & Market Data
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/9fin/](https://apis.io/providers/9fin/).
 
